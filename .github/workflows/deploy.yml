@@ -8,6 +8,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - name: Dateien per SFTP hochladen (ohne zu löschen)
         env:
           SFTP_HOST: ${{ secrets.SFTP_HOST }}
@@ -15,4 +17,4 @@ jobs:
           SFTP_PASSWORD: ${{ secrets.SFTP_PASSWORD }}
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq lftp
-          lftp -c "set sftp:auto-confirm yes; set net:max-retries 2; open -u \"$SFTP_USER\",\"$SFTP_PASSWORD\" sftp://$SFTP_HOST; mirror -R --verbose --only-newer --exclude-glob .git* --exclude-glob .github/ --exclude README.md ./ /ahmadziar/"
+          lftp -c "set sftp:auto-confirm yes; set net:max-retries 2; open -u \"$SFTP_USER\",\"$SFTP_PASSWORD\" sftp://$SFTP_HOST; mirror -R --verbose --only-newer --exclude '^\.git' --exclude '^README\.md$' ./ /ahmadziar/; rm -r -f /ahmadziar/.git /ahmadziar/.github /ahmadziar/.gitignore /ahmadziar/.gitattributes"
