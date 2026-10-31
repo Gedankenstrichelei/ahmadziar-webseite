@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ahmad Ziar Samimi – Die Trilogie DU · WIR · ER</title>
+<meta name="description" content="Die Album-Trilogie DU, WIR und ER von Ahmad Ziar Samimi: alle Lieder streamen, Songtexte lesen und auf YouTube anhören.">
+<link rel="canonical" href="https://ahmadziar.de/">
+<meta name="theme-color" content="#1c1620">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="Ahmad Ziar Samimi">
+<meta property="og:title" content="Ahmad Ziar Samimi – Die Trilogie DU · WIR · ER">
+<meta property="og:description" content="Alle Lieder der Trilogie streamen, Songtexte lesen und auf YouTube anhören.">
+<meta property="og:url" content="https://ahmadziar.de/">
+<meta property="og:image" content="https://ahmadziar.de/bilder/vorschau-trilogie.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="bilder/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="bilder/favicon.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="bilder/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+<script src="musik-daten.js" defer></script>
+<script src="zusatz.js" defer></script>
+<script src="musik.js" defer></script>
+</head>
+<body>
+<a class="sprung" href="#musik">Direkt zur Musik</a>
+
+<header class="held" id="start">
+  <div class="rahmen held__innen">
+    <nav class="held__oben" aria-label="Bereiche">
+      <a href="#musik">Lieder</a>
+      <a href="#ueber-mich">Über mich</a>
+    </nav>
+    <h1 class="held__name" id="name"><span>Ahmad</span><span>Ziar</span><span>Samimi</span></h1>
+    <p class="held__unter">Die Trilogie DU · WIR · ER</p>
+  </div>
+</header>
+
+<div class="band band--tinte" id="band-oben" aria-hidden="true"></div>
+
+<main>
+  <section class="termine" aria-labelledby="termine-titel">
+    <h2 class="sr-only" id="termine-titel">Die drei Alben</h2>
+    <ol id="termine"></ol>
+    <div class="termine__knopf">
+      <button class="block block--tinte" type="button" id="held-streamen" hidden></button>
+    </div>
+  </section>
+
+  <section class="musik" id="musik" aria-label="Musik">
+    <div id="alben">
+      <noscript><p class="rahmen hinweis">Die Alben brauchen JavaScript. Bitte JavaScript aktivieren und die Seite neu laden.</p></noscript>
+    </div>
+  </section>
+
+  <section class="ueber" id="ueber-mich" aria-labelledby="ueber-titel">
+    <div class="ueber__raster">
+      <figure class="ueber__foto duo" id="foto" data-ersatz="aus">
+        <img src="bilder/ahmad.jpg" alt="Ahmad Ziar Samimi" width="1000" height="1250">
+        <figcaption class="ueber__hinweis"><b>Dein Foto</b><span>Datei bilder/ahmad.jpg, am besten im Hochformat</span></figcaption>
+      </figure>
+      <div class="ueber__inhalt">
+        <h2 class="ueber__titel" id="ueber-titel"><span>Über</span> <span>mich</span></h2>
+        <div class="rahmen ueber__text">
+          <p class="ueber__lead">Meine Lieder sind meine Art auszudrücken, was in mir vorgeht.</p>
+          <p>Ich bin Ahmad Ziar Samimi. In meiner Musik gebe ich meinen Gedanken und Gefühlen eine Form: meinem Glauben, meinem Inneren und dem, was mich bewegt. Die Lieder handeln von der Seele, von Gemeinschaft und von Menschlichkeit.</p>
+          <div class="ueber__entstehung">
+            <h3 class="ueber__klein">So entstehen meine Lieder</h3>
+            <p>Am Anfang stehen meine eigenen Worte. Die Musik dazu, also Melodie, Gesang und Klang, entsteht mit Hilfe künstlicher Intelligenz. So bekommen meine Texte eine Form, die man hören kann.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="trilogie" id="trilogie" aria-labelledby="trilogie-titel">
+    <div class="rahmen">
+      <h2 class="trilogie__titel" id="trilogie-titel">Über die Trilogie</h2>
+      <p class="trilogie__text">DU, WIR und ER sind drei Alben, die zusammen eine Trilogie bilden. Ihre Lieder kreisen um Glauben und Seele, um Gemeinschaft und Menschlichkeit. Erschienen sind sie nacheinander im Jahr&nbsp;2025.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="fuss">
+  <div class="rahmen fuss__innen">
+    <p>© 2026 Ahmad Ziar Samimi</p>
+    <p>Kontakt: <a href="mailto:info@ahmadziar.de">info@ahmadziar.de</a></p>
+    <p><a href="datenschutz.html">Datenschutzerklärung</a></p>
+  </div>
+</footer>
+
+<dialog class="blatt" id="streamen" aria-labelledby="streamen-titel">
+  <p class="blatt__ueber" id="streamen-ueber"></p>
+  <h2 class="blatt__titel" id="streamen-titel">Wo möchtest du hören?</h2>
+  <ul class="blatt__liste" id="streamen-liste"></ul>
+  <a class="blatt__alle" id="streamen-alle" href="#"><span>Alle Plattformen auf einer Seite</span></a>
+  <button class="block block--linie" type="button" data-schliessen>Schließen</button>
+</dialog>
+
+<dialog class="text" id="songtext" aria-labelledby="songtext-titel">
+  <div class="text__kopf">
+    <p class="text__herkunft" id="songtext-herkunft"></p>
+    <h2 class="text__titel" id="songtext-titel"></h2>
+    <button class="text__zu" type="button" data-schliessen aria-label="Songtext schließen">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/></svg>
+    </button>
+  </div>
+  <div class="text__inhalt" id="songtext-text" tabindex="-1"></div>
+  <div class="text__fuss">
+    <div class="text__knoepfe">
+      <button class="block block--akzent" type="button" id="songtext-streamen">Lied streamen</button>
+      <a class="block block--linie" id="songtext-youtube" href="#">YouTube</a>
+    </div>
+    <div class="text__weiter">
+      <button class="weiter" type="button" data-richtung="-1"><span class="weiter__pfeil" aria-hidden="true">‹</span><span class="weiter__titel"></span></button>
+      <button class="weiter weiter--vor" type="button" data-richtung="1"><span class="weiter__titel"></span><span class="weiter__pfeil" aria-hidden="true">›</span></button>
+    </div>
+  </div>
+</dialog>
+
+</body>
+</html>
