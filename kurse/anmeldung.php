@@ -36,8 +36,9 @@ function seite(string $titel, string $ueberschrift, string $html, bool $ok): voi
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title><?= esc($titel) ?> – KI im Alltag</title>
 <style>
+@font-face{font-family:Karla;src:url("fonts/karla.woff") format("woff");font-weight:100 900;font-style:normal;font-display:swap}
 *{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:19px;line-height:1.65;color:#3b2418;background:#f6efe6}
+body{margin:0;font-family:Karla,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:19px;line-height:1.65;color:#3b2418;background:#f6efe6}
 .wrap{max-width:720px;margin:0 auto;padding:0 20px}
 header{background:#5b3a29;color:#f6efe6;padding:28px 0}
 header p{margin:0;font-weight:700;font-size:1.1rem}
