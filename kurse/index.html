@@ -63,6 +63,7 @@ button:hover,.btn:hover{background:#472c1e}
 .step .nr{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:#e8b4b8;color:#3b2418;font-weight:700;font-size:.9rem;margin-bottom:8px}
 .step h3{margin:0 0 4px;font-size:1.1rem;color:#5b3a29}
 .step p{margin:0;color:#7a5a47;font-size:.95rem}
+.formbox{background:#fff;border-radius:16px;padding:24px 20px;border:2px solid #d8c8f0}.formbox .btn{display:block;width:100%}.formbox .small{font-size:.9rem;margin:14px 0 0}
 form{background:#fff;border-radius:16px;padding:24px 20px;border:2px solid #d8c8f0}
 .field{margin-bottom:22px}
 label,.legend{display:block;font-weight:700;margin-bottom:6px}
@@ -258,6 +259,14 @@ footer p{margin:0 0 8px}
   <div class="wrap">
     <h2>Jetzt unverbindlich vormerken</h2>
     <p class="hint">Die Vormerkung ist kostenlos und unverbindlich. Sobald die Termine feststehen, melde ich mich bei dir.</p>
+    <div class="formbox">
+      <p>Mit einem Klick öffnest du ein kurzes Formular (Name, E-Mail, bevorzugte Zeit). Es ist kostenlos und unverbindlich.</p>
+      <!-- PLATZHALTER: Sobald das Google-Formular "Kurs KI im Alltag – Vormerkung" existiert, hier bei href die Formular-Adresse (https://forms.gle/...) eintragen.
+           Bis dahin öffnet der Button eine E-Mail an info@ahmadziar.de. -->
+      <a class="btn" id="formlink" href="mailto:info@ahmadziar.de?subject=Vormerkung%20Kurs%20KI%20im%20Alltag">Unverbindlich vormerken</a>
+      <p class="small">Mit dem Klick verlässt du diese Seite. Das Formular wird von Google bereitgestellt. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+    </div>
+    <!-- Altes Formular (lief über PHP bei IONOS und funktioniert auf GitHub Pages nicht):
     <form action="anmeldung.php" method="post" accept-charset="UTF-8">
       <div class="field">
         <label for="name">Name</label>
@@ -291,6 +300,7 @@ footer p{margin:0 0 8px}
       </div>
       <button type="submit" class="btn">Unverbindlich vormerken</button>
     </form>
+    -->
   </div>
 </section>
 
